@@ -1,0 +1,11 @@
+{
+    "geode": "v6.0.0-beta.2",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "svyatik.runcounter",
+    "name": "RunCounter",
+    "version": "v1.0.0",
+    "developer": "Svyatik",
+    "description": "Сохраняет лучшие раны на уровнях и строит цепочку прохождения."
+}
