@@ -19,3 +19,11 @@ jobs:
         uses: geode-sdk/build-geode-mod@main
         with:
           target: Android64
+
+      - name: Upload Geode mod
+        uses: actions/upload-artifact@v4
+        with:
+          name: RunCounter-Android64
+          path: build/**/*.geode
+          if-no-files-found: error
+          
